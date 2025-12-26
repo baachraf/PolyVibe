@@ -1,0 +1,199 @@
+{
+  "gemini": {
+    "displayName": "Google Gemini",
+    "settings": [
+      {
+        "key": "temperature",
+        "label": "Temperature",
+        "type": "slider",
+        "default": 0.9,
+        "min": 0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Controls randomness. Lower for less creative, higher for more diverse responses."
+      },
+      {
+        "key": "top_p",
+        "label": "Top-P",
+        "type": "slider",
+        "default": 1.0,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "info": "Nucleus sampling. Considers the smallest set of tokens whose cumulative probability exceeds P."
+      },
+      {
+        "key": "top_k",
+        "label": "Top-K",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "info": "Considers the top K most likely tokens at each step."
+      },
+      {
+        "key": "max_output_tokens",
+        "label": "Max Tokens",
+        "type": "number",
+        "default": 8192,
+        "min": 1,
+        "info": "Maximum number of tokens to generate in the response."
+      }
+    ]
+  },
+  "deepseek": {
+    "displayName": "DeepSeek",
+    "settings": [
+      {
+        "key": "temperature",
+        "label": "Temperature",
+        "type": "slider",
+        "default": 0.7,
+        "min": 0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Controls randomness. Lower for more deterministic code, higher for more creative solutions."
+      },
+      {
+        "key": "top_p",
+        "label": "Top-P",
+        "type": "slider",
+        "default": 0.95,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "info": "Nucleus sampling. Lower values for more focused code generation."
+      },
+      {
+        "key": "max_tokens",
+        "label": "Max Tokens",
+        "type": "number",
+        "default": 4096,
+        "min": 1,
+        "max": 8192,
+        "info": "Maximum number of tokens to generate. All DeepSeek models support up to 8192 tokens."
+      },
+      {
+        "key": "frequency_penalty",
+        "label": "Frequency Penalty",
+        "type": "slider",
+        "default": 0.1,
+        "min": -2.0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Reduces repetition in generated code."
+      },
+      {
+        "key": "presence_penalty",
+        "label": "Presence Penalty",
+        "type": "slider",
+        "default": 0.1,
+        "min": -2.0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Encourages use of new concepts in code."
+      },
+      {
+        "key": "stop",
+        "label": "Stop Sequences",
+        "type": "text",
+        "default": "\\n\\n,```",
+        "info": "Sequences that stop generation (comma-separated). Useful for code blocks."
+      }
+    ]
+  },
+  "qwen": {
+    "displayName": "Alibaba Qwen",
+    "settings": [
+      {
+        "key": "temperature",
+        "label": "Temperature",
+        "type": "slider",
+        "default": 0.1,
+        "min": 0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Lower values (e.g., 0.1) produce more deterministic, focused output."
+      },
+      {
+        "key": "top_p",
+        "label": "Top-P (Nucleus Sampling)",
+        "type": "slider",
+        "default": 0.95,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "info": "Higher values (e.g., 0.95) allow more diverse token selection while staying relevant."
+      },
+      {
+        "key": "max_tokens",
+        "label": "Max Output Tokens",
+        "type": "number",
+        "default": 8192,
+        "min": 1,
+        "max": 8192,
+        "info": "Maximum tokens in the generated response. All Qwen models support up to 8,192 output tokens."
+      },
+      {
+        "key": "repetition_penalty",
+        "label": "Repetition Penalty",
+        "type": "slider",
+        "default": 1.1,
+        "min": 0.1,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Values >1.0 reduce repetition (recommended: 1.05–1.1 for code). Supported in native API."
+      }
+    ],
+    "contextInfo": {
+      "totalContext": 1000000,
+      "maxOutput": 8192,
+      "note": "Context windows vary by model. qwen-turbo/plus/max support 32K tokens. qwen3-max supports up to 262K tokens, and qwen3-coder-plus supports up to 1M tokens."
+    }
+  },
+  "glm": {
+    "displayName": "Zhipu GLM",
+    "settings": [
+      {
+        "key": "temperature",
+        "label": "Temperature",
+        "type": "slider",
+        "default": 0.95,
+        "min": 0,
+        "max": 2.0,
+        "step": 0.01,
+        "info": "Controls randomness. Higher values for more creative responses."
+      },
+      {
+        "key": "top_p",
+        "label": "Top-P",
+        "type": "slider",
+        "default": 0.7,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "info": "Nucleus sampling. Considers the smallest set of tokens whose cumulative probability exceeds P."
+      },
+      {
+        "key": "max_tokens",
+        "label": "Max Tokens",
+        "type": "number",
+        "default": 8192,
+        "min": 1,
+        "max": 128000,
+        "info": "Maximum number of tokens to generate in the response. Varies by model (e.g., GLM-4.6 supports up to 128K)."
+      },
+      {
+        "key": "stop",
+        "label": "Stop Sequences",
+        "type": "text",
+        "default": "",
+        "info": "Sequences that stop generation (comma-separated)."
+      }
+    ],
+    "contextInfo": {
+      "totalContext": 200000,
+      "maxOutput": 128000,
+      "note": "Context and output limits vary by model. GLM-4.6 supports a 200K context window and 128K max output."
+    }
+  }
+}

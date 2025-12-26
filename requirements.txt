@@ -1,0 +1,16 @@
+﻿fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+aiofiles
+aiohttp
+google-generativeai
+openai>=1.0.0
+tiktoken
+tree-sitter==0.21.3
+tree-sitter-languages==1.10.2
+chromadb
+sentence-transformers
+send2trash
+ptyprocess
+pywinpty

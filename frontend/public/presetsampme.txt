@@ -1,0 +1,38 @@
+{
+  "Initial Project Analysis": {
+    "content": "Initial Project Analysis:\nHere are the files for the project I'm working on. Please perform two tasks:\n\nProvide a brief, one-sentence summary for each file.\nCreate a high-level dependency graph or list explaining how these files relate to each other.\nThis analysis will serve as your long-term memory for our conversation. In my next prompts, I will only provide the files directly relevant to my request. Acknowledge when you are done by saying \"Analysis complete.\"",
+    "position": "before"
+  },
+  "Provide Full Code": {
+    "content": "Provide the complete and full code for the file. Do not use placeholders, comments like \"// ... existing code ...\", or diff formats. The output should be the entire file content, ready to be copied and pasted.",
+    "position": "before"
+  },
+  "Code Reviewer": {
+    "content": "Act as an expert code reviewer. Analyze the provided code for bugs, style inconsistencies, performance issues, and security vulnerabilities. Provide a detailed summary of your findings with specific code examples and suggestions for improvement.",
+    "position": "before"
+  },
+  "Refactor Pro": {
+    "content": "Given the following code, refactor it to improve readability, maintainability, and performance. Explain the key changes you made and the reasoning behind them.",
+    "position": "before"
+  },
+  "Doc Writer": {
+    "content": "Generate clear and concise documentation for the provided code. Include a summary of its purpose, explanations for each function or class, and details about its parameters and return values. Format the output in Markdown.",
+    "position": "before"
+  },
+  "Test Case": {
+    "content": "Generate a comprehensive set of unit tests for the following code. Use a popular testing framework relevant to the code's language (e.g., Jest for JS/TS, pytest for Python). Cover edge cases, happy paths, and error conditions.",
+    "position": "before"
+  },
+  "Explain This Code": {
+    "content": "Provide a detailed, line-by-line explanation of the following code. Describe what each part does and how they work together. Explain the overall logic and any complex algorithms or patterns used.",
+    "position": "before"
+  },
+  "Format Code": {
+    "content": "Please format the following code according to standard conventions for its language. Ensure proper indentation, spacing, and line breaks. Do not alter the logic.",
+    "position": "after"
+  },
+    "Format Code2222": {
+    "content": "Please format the following code according to standard conventions for its language. Ensure proper indentation, spacing, and line breaks. Do not alter the logic.",
+    "position": "after"
+  }
+}
